@@ -445,7 +445,7 @@ def clients_add():
         user_id=user.user_id,
         name=data.get('name'),
         email=data.get('email'),
-        telephone=data.get('telephone')
+        phone_number=data.get('telephone')
     )
     db.session.add(client)
     db.session.commit()

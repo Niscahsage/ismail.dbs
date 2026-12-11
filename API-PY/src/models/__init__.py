@@ -352,7 +352,7 @@ class Clients(db.Model):
     date_created = Column(DateTime, default=datetime.utcnow)
     date_updated = Column(DateTime, default=datetime.utcnow)
     provider = Column(String(50))
-    phone_number = Column(Integer)
+    phone_number = Column(String(50))
     country_code = Column(String(50))
     user_id = Column(Integer, ForeignKey('users.user_id'), unique=True)
     

@@ -15,7 +15,7 @@ export const authApi = {
 
 export const accountApi = {
   getCurrentUser: () => api.get('auth/me'),
-  updateProfile: (data: { name?: string; telephone?: string; country_code?: string; national_id?: string }) => api.post('auth/edit', data),
+  updateProfile: (data: { name?: string; telephone?: string; country_code?: string; national_id?: string }) => api.put('auth/edit', data),
 }
 
 export const libraryApi = {

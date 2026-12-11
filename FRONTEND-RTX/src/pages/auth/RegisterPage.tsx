@@ -37,7 +37,7 @@ export function RegisterPage() {
     setError('')
     setIsLoading(true)
     try {
-      await api.post('/clients/add', {
+      await api.post('/auth/clients/add', {
         name: data.name,
         email: data.email,
         password: data.password,

@@ -2,7 +2,7 @@ import axios from 'axios'
 import { tokenStorage } from './tokenStorage'
 import { responseInterceptor } from './interceptor'
 
-const API_BASE = import.meta.env.VITE_API_URL
+const API_BASE = import.meta.env.VITE_API_URL || ''
 const BASE_URL = `${API_BASE}/api`
 
 export const API_BASE_URL = API_BASE
@@ -40,7 +40,7 @@ export const authApi = {
 
 export const accountApi = {
   getCurrentUser: () => api.get('auth/me'),
-  updateProfile: (data: { name?: string; telephone?: string; country_code?: string; national_id?: string }) => api.post('auth/edit', data),
+  updateProfile: (data: { name?: string; telephone?: string; country_code?: string; national_id?: string }) => api.put('auth/edit', data),
 }
 
 export const libraryApi = {

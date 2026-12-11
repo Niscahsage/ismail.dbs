@@ -23,7 +23,6 @@ export default defineConfig(({ mode }) => {
           name: 'DADS BOOKSHELVES (DBS) v' + version,
           short_name: 'DBS',
           version: version,
-          short_name: 'DBS',
           description: 'Digital Bookshelf System',
           theme_color: '#6366f1',
           background_color: '#ffffff',
